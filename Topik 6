@@ -1,0 +1,9 @@
+mkdir -p ~/Desktop/topik-reading
+cd ~/Desktop/topik-reading
+cp ~/Downloads/topik-reading-30-explanations.html index.html
+git init
+git add index.html
+git commit -m "Add TOPIK reading quiz with detailed explanations"
+git branch -M main
+git remote add origin https://github.com/habella2310-glitch/-.git
+git push -u origin main
